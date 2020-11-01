@@ -2,5 +2,5 @@
 * ID以何种类型存储？更库，分库，分表，分布式数据库 时不会受到影响？  
 * 数据库日期时间如何存储，不同国家地区，日期如何显示，服务器所在地对于时间显示的策略？  
 * Postgres 字段及表创建保留字 ,JAP创建表时出现错误： PSQLException: ERROR: syntax error at or near desc    
-desc 是一个保留字，不能使用 
+desc , order 是一个保留字，不能使用    
 https://www.postgresql.org/docs/current/sql-keywords-appendix.html
