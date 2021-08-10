@@ -4,4 +4,4 @@
 
 [A Guide To Caching in Spring](https://howtodoinjava.com/spring-boot2/spring-boot-cache-example/)
 
-[Spring-boot-cache-example](https://howtodoinjava.com/spring-boot2/spring-boot-cache-example/)
+[Spring boot cache example](https://howtodoinjava.com/spring-boot2/spring-boot-cache-example/)
