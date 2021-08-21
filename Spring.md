@@ -10,3 +10,7 @@
 
 [spring-data-jpa-generate-db-schema](https://www.baeldung.com/spring-data-jpa-generate-db-schema)
 
+**Spring restful api **
+
+https://www.baeldung.com/spring-response-entity
+
