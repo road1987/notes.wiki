@@ -4,3 +4,9 @@
 * Postgres 字段及表创建保留字 ,JAP创建表时出现错误： PSQLException: ERROR: syntax error at or near desc    
 desc , order 是一个保留字，不能使用    
 https://www.postgresql.org/docs/current/sql-keywords-appendix.html
+
+
+## LIQUIBASE
+
+[Why and When use Liquibase](https://stackoverflow.com/questions/29760629/why-and-when-liquibase#:~:text=When%20you%20have%20multiple%20database,flyway%20will%20be%20very%20useful.)
+
