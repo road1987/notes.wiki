@@ -1,0 +1,1 @@
+[soap-vs-rest](https://smartbear.com/blog/soap-vs-rest-whats-the-difference/)
