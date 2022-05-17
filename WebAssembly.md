@@ -1,0 +1,1 @@
+[What Is WebAssembly and Why Do You Need It?](https://thenewstack.io/what-is-webassembly-and-why-do-you-need-it/#:~:text=With%20WebAssembly%20you%20can%20develop,and%20even%20portable%20language%20implementations.)
